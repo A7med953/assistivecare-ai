@@ -118,4 +118,6 @@ React 19 · TypeScript · Vite · Tailwind CSS v4 · React Router 7 · TanStack 
 
 ## النشر
 
-أي push على `main` بيبني الموقع ويرفعه على GitHub Pages أوتوماتيك (`.github/workflows/deploy.yml`).
+```bash
+npm run deploy     # بيبني ويرفع dist على فرع gh-pages → الرابط بيتحدث في دقيقة
+```

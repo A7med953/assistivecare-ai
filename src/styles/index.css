@@ -1,0 +1,14 @@
+/* Tailwind v4 + تصميم الديمو (نفس ألوان ومكونات آخر نسخة مع م. محمد فوزي) */
+@import "tailwindcss";
+/* layer(components) عشان utilities بتاعة Tailwind (hidden, lg:grid ...) تكسب على الكلاسات دي */
+@import "./globals.css" layer(components);
+
+/* ألوان التصميم متاحة كـ utilities: bg-pri, text-mut, border-line ... */
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --color-bg: #f6f6f1; --color-card: #ffffff; --color-soft: #e7eee8; --color-soft2: #dbe6dd; --color-line: #e1e6e1;
+  --color-pri: #6f8f7c; --color-pri-d: #4f6f5c; --color-pri-l: #a9c2b1; --color-ink: #1f2a24; --color-mut: #6b766f;
+  --color-red: #c95a5a; --color-red-l: #f7e3e1; --color-amb: #c79a3b; --color-amb-l: #f7eedb;
+  --color-blu: #4f7f9e; --color-blu-l: #e4eef4; --color-grn: #3f9a6a; --color-grn-l: #dff1e6;
+  --breakpoint-lg: 1100px; --breakpoint-md: 820px;
+}

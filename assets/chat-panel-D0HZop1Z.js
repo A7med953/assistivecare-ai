@@ -1,0 +1,21 @@
+import{c as o,a as m,b as i,z as F,D as S,d as P,r as n,j as s,P as Q,B as b,E as z}from"./index-BFiwBHGh.js";/**
+ * @license lucide-react v0.453.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const R=o("BookMarked",[["path",{d:"M10 2v8l3-3 3 3V2",key:"sqw3rj"}],["path",{d:"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20",key:"k3hazp"}]]);/**
+ * @license lucide-react v0.453.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const T=o("RotateCcw",[["path",{d:"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8",key:"1357e3"}],["path",{d:"M3 3v5h5",key:"1xhq8a"}]]);/**
+ * @license lucide-react v0.453.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const A=o("Send",[["path",{d:"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z",key:"1ffxy3"}],["path",{d:"m21.854 2.147-10.94 10.939",key:"12cjpa"}]]);/**
+ * @license lucide-react v0.453.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const D=o("ShieldAlert",[["path",{d:"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",key:"oel41y"}],["path",{d:"M12 8v4",key:"1got3b"}],["path",{d:"M12 16h.01",key:"1drbdi"}]]),I=()=>m({mutationFn:async a=>(await i.post("/chat/sessions",a)).data}),$=a=>F({queryKey:["chat",a],queryFn:async()=>(await i.get(`/chat/sessions/${a}/messages`)).data,enabled:!!a});function K(a){const c=S();return m({mutationFn:async l=>(await i.post(`/chat/sessions/${a}/messages`,{content:l})).data,onSuccess:()=>c.invalidateQueries({queryKey:["chat",a]})})}function L(a){const c=S();return m({mutationFn:()=>i.delete(`/chat/sessions/${a}/messages`),onSuccess:()=>c.setQueryData(["chat",a],[])})}function U({title:a,sub:c,welcome:l,suggestions:C,category:M,childId:N,compact:q}){var v;const t=P(),w=I(),[r,E]=n.useState(),p=$(r),d=K(r),H=L(r),[x,g]=n.useState(""),[h,j]=n.useState(),u=n.useRef(null);n.useEffect(()=>{w.mutate({childId:N,consultationCategory:M},{onSuccess:e=>E(e.sessionId)})},[]),n.useEffect(()=>{var e;(e=u.current)==null||e.scrollTo({top:u.current.scrollHeight,behavior:"smooth"})},[p.data,h]);const y=e=>{e=e.trim(),!(!e||!r||d.isPending)&&(g(""),j(e),d.mutate(e,{onSettled:()=>j(void 0)}))};return s.jsxs("div",{className:"col h-full",style:{gap:10},children:[!q&&s.jsx(Q,{title:a,sub:c,actions:s.jsxs(b,{variant:"ghost",sm:!0,onClick:()=>H.mutate(),children:[s.jsx(T,{}),t.chat.newChat]})}),s.jsxs("div",{className:"disclaimer",children:[s.jsx(D,{}),s.jsxs("span",{children:[s.jsx("b",{children:t.chat.disclaimer})," ",t.chat.disclaimerText]})]}),s.jsxs("div",{ref:u,className:"chat card flex-1",style:{background:"var(--bg)",minHeight:300},"aria-live":"polite",children:[s.jsx("div",{className:"msg bot",children:l}),(v=p.data)==null?void 0:v.map(e=>{var f;return e.senderType==="User"?s.jsx("div",{className:"msg me",children:e.content},e.messageId):s.jsxs("div",{className:"msg bot",children:[e.content,!!((f=e.sources)!=null&&f.length)&&s.jsxs("div",{className:"src",children:[s.jsxs("span",{children:[s.jsx(R,{})," ",s.jsx("b",{children:t.chat.sources})]}),e.sources.map((k,B)=>s.jsxs("span",{children:["[",B+1,"] ",k.title]},k.sourceId))]})]},e.messageId)}),h&&s.jsxs(s.Fragment,{children:[s.jsx("div",{className:"msg me",children:h}),s.jsx("div",{className:"typing",children:t.chat.typing})]})]}),s.jsx(z,{error:d.error}),s.jsx("div",{className:"sugs",children:C.map(e=>s.jsx("button",{onClick:()=>y(e),children:e},e))}),s.jsxs("form",{className:"row",onSubmit:e=>{e.preventDefault(),y(x)},children:[s.jsx("input",{className:"input",value:x,onChange:e=>g(e.target.value),placeholder:t.chat.placeholder,autoComplete:"off"}),s.jsx(b,{type:"submit","aria-label":t.common.send,disabled:!r,children:s.jsx(A,{})})]})]})}export{U as C};

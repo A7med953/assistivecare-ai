@@ -1,0 +1,1 @@
+import{j as s}from"./index-BFiwBHGh.js";function i({children:r,buttons:a}){return s.jsxs("div",{className:"watch",children:[s.jsx("div",{className:"oled",children:r}),a&&s.jsxs("div",{className:"wbtns",dir:"ltr",children:[s.jsxs("span",{children:["◀ ",a[0]]}),s.jsx("span",{children:a[1]}),s.jsxs("span",{children:[a[2]," ▶"]})]})]})}export{i as W};
